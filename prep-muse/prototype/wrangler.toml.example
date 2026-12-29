@@ -1,0 +1,6 @@
+# EXAMPLE ONLY — not deployed by prep. Carlo: copy to wrangler.toml only after
+# venture/budget choice + Cloudflare spend limits. No secrets/bindings needed.
+name = "ledger-desk-synthetic-demo"
+main = "src/worker.js"
+compatibility_date = "2026-12-30"
+workers_dev = true

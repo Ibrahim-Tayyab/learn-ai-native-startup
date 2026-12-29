@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" font-family="sans-serif">
+<rect width="920" height="260" fill="#0f172a"/><text x="24" y="36" fill="#fbbf24" font-size="20" font-weight="bold">Ledger Desk — SYNTHETIC DEMO architecture (prep only, not evidence)</text>
+<g font-size="15" fill="#e2e8f0">
+<rect x="24" y="70" width="190" height="110" rx="12" fill="#1e293b" stroke="#475569"/><text x="44" y="105">1 Intake</text><text x="44" y="132" fill="#94a3b8">message / photo</text><text x="44" y="154" fill="#94a3b8">source + confidence</text>
+<rect x="264" y="70" width="190" height="110" rx="12" fill="#1e293b" stroke="#f87171"/><text x="284" y="105">2 Review queue</text><text x="284" y="132" fill="#94a3b8">flags block approval</text><text x="284" y="154" fill="#94a3b8">human approve/reject</text>
+<rect x="504" y="70" width="190" height="110" rx="12" fill="#1e293b" stroke="#34d399"/><text x="524" y="105">3 Monthly close</text><text x="524" y="132" fill="#94a3b8">approved entries only</text><text x="524" y="154" fill="#94a3b8">ask-the-books</text>
+<rect x="720" y="70" width="176" height="110" rx="12" fill="#1e293b" stroke="#475569"/><text x="740" y="105">Append-only log</text><text x="740" y="132" fill="#94a3b8">undo = reversal</text><text x="740" y="154" fill="#94a3b8">never delete</text>
+<path d="M214 125h50M454 125h50M694 125h26" stroke="#fbbf24" stroke-width="3" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6z" fill="#fbbf24"/></marker></defs>
+<text x="24" y="225" fill="#f87171">No auto-send · no payments · no real data · zero interviews / pilot</text></g></svg>
