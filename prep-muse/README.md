@@ -1,5 +1,13 @@
 # prep-muse/ — Founders Academy (B4) PREP ONLY, NOT GRADED EVIDENCE
 
+![Bootcamp 4 overview](assets/b4-overview.png)
+
+![Gates and defences](assets/b4-gates-defences.png)
+
+![Synthetic prototype](assets/b4-prototype.png)
+
+![Repository structure](assets/b4-structure.png)
+
 > **Clearly labelled prep, pushed 2026-12-30 at Carlo's order (parallel prep;
 > B4 graded work comes after B1 in his order).** Nothing in this folder is a
 > completed step, interview, user, pilot, payment, letter of intent,
@@ -49,6 +57,13 @@
   no clone, no verbatim script.
 - CARLO-INPUTS.md — decisions only Carlo can make, in order.
 - STATUS.md — honest % and blockers.
+- drafts-complete/ — 55 reflection drafts (00–54), 7 defence script
+  drafts, 4 gate packets, interview/pilot pack, venture recommendation.
+- prototype/ — synthetic Ledger Desk step-14 prop + tests (9 pass on
+  file, docs/TEST-REPORT.md), invented data only, not deployed.
+- defence-placeholder/ — generic TTS defence MP3/MP4 + transcripts for
+  steps 6/15/24/27/35/42/51, filenames PLACEHOLDER-NOT-CARLO-VOICE.
+- assets/ — README images. B4-VERIFIED-DEC30.md — Dec 30 verification.
 
 ## Order of work
 B1 AI at Work first (Carlo's order), B4 prep in parallel, B4 graded steps

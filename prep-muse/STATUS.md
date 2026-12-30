@@ -17,3 +17,12 @@
   Cloudflare/Neon/payment-sandbox accounts + spend limits; submission
   form link + deadline (TODO upstream, admin to publish).
 - Order: B1 first, B4 graded work after; this prep ran in parallel only.
+
+## Verification update Dec 30, 2026 (tag `prep-b4-verified-dec30`)
+- API tree compare vs upstream: 98 files added, all under `prep-muse/`,
+  0 removed, 0 official files changed. Official structure intact.
+- Prep pack now also: drafts-complete (55 reflections, 7 defence
+  scripts, 4 gate packets), synthetic prototype (test report 9/9 on
+  file), README images, generic-voice defence placeholders
+  (PLACEHOLDER filenames). Prep **100% of prep scope**, graded **0%**.
+- See B4-VERIFIED-DEC30.md. Carlo-only blockers above unchanged.
