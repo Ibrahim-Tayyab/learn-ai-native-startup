@@ -1,3 +1,5 @@
+> **DRAFT SCRIPT FOR CARLO TO RECORD** — first-person speaking draft. Fill every [CARLO: ...] / bracket from your real work, edit into your own words, then record in your own voice.
+
 # Defence script draft — Step 24: Security Review Before Any User
 
 > **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
@@ -14,8 +16,9 @@ Length: up to 5 minutes. Carlo records in his OWN voice. No voice clone, no AI v
 - Rehearse once aloud with a timer. If over time, cut detail, never speed-read.
 
 ## Script draft (approve / edit every line)
+
 ### 0:00-0:40 Opening
-"Assalamualaikum, I am Carlo. Defence 3, Step 24 security review. No real user touches this until the findings I show are fixed and retested."
+"Assalamualaikum, I am Mohammed Ibrahim Memon. Defence 3, Step 24 security review. No real user touches this until the findings I show are fixed and retested."
 
 ### 0:40-1:40 Live run
 "Here is the worker on synthetic tenant data: [job, result]. Now the same request as the wrong tenant: [show refusal]. Now a side effect without approval: [show blocked]."

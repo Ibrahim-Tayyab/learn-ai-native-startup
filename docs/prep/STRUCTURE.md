@@ -13,3 +13,7 @@ Drafts, checklists, prototype code, visuals and defence scripts for Carlo's revi
 - `NOTES-DRAFT.md` — draft notes from that run, for Carlo review.
 - `reflection-drafts/PROTOTYPE-RUN-REFLECTION-DRAFT.md` — draft reflection grounded in the run log, with [CARLO: ...] prompts.
 - `VENTURE-RECOMMENDATION-MEMO.md`, `PITCH-DRAFT.md`, `PILOT-INTERVIEW-CHECKLIST-TEMPLATE.md` — B4 recommendation/pitch drafts and blank real-interview/pilot checklist (no fabricated evidence).
+
+## Defence scripts and placeholders
+- Defence script drafts (first-person, DRAFT SCRIPT FOR CARLO TO RECORD): `drafts-complete/defence/step-06/15/24/27/35/42/51-defence-script-draft.md`.
+- Placeholder index with own-voice final slots: `defence-placeholder/INDEX.md`.

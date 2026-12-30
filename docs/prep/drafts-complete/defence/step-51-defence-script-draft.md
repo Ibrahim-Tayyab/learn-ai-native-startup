@@ -1,3 +1,5 @@
+> **DRAFT SCRIPT FOR CARLO TO RECORD** — first-person speaking draft. Fill every [CARLO: ...] / bracket from your real work, edit into your own words, then record in your own voice.
+
 # Defence script draft — Step 51: Capstone, Demo Day
 
 > **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
@@ -14,8 +16,9 @@ Length: up to 10 minutes. Carlo records in his OWN voice. No voice clone, no AI 
 - Rehearse once aloud with a timer. If over time, cut detail, never speed-read.
 
 ## Script draft (approve / edit every line)
+
 ### 0:00-1:00 Three questions
-"Assalamualaikum, I am Carlo. What I built: [service/product, for whom, price per result]. How I built it: [worker, MCP connector/app, approvals, tenant walls]. How I entered the market: [beachhead, channel, evidence]."
+"Assalamualaikum, I am Mohammed Ibrahim Memon. What I built: [service/product, for whom, price per result]. How I built it: [worker, MCP connector/app, approvals, tenant walls]. How I entered the market: [beachhead, channel, evidence]."
 
 ### 1:00-3:00 Live demo
 "Live demo on consenting customer data or sandbox only: [job from entry to approved result]. Watch approval [ ], tenant wall [ ], audit trail [ ]. Backup screenshots are ready if live fails."

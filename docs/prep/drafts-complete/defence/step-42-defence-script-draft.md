@@ -1,3 +1,5 @@
+> **DRAFT SCRIPT FOR CARLO TO RECORD** — first-person speaking draft. Fill every [CARLO: ...] / bracket from your real work, edit into your own words, then record in your own voice.
+
 # Defence script draft — Step 42: The Founder Operating System
 
 > **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
@@ -14,8 +16,9 @@ Length: up to 5 minutes. Carlo records in his OWN voice. No voice clone, no AI v
 - Rehearse once aloud with a timer. If over time, cut detail, never speed-read.
 
 ## Script draft (approve / edit every line)
+
 ### 0:00-0:40 Opening
-"Assalamualaikum, I am Carlo. Defence 6, Step 42 launch gate and founder operating system. My decision is [launch / adjust / hold] from evidence, not optimism."
+"Assalamualaikum, I am Mohammed Ibrahim Memon. Defence 6, Step 42 launch gate and founder operating system. My decision is [launch / adjust / hold] from evidence, not optimism."
 
 ### 0:40-1:50 Founder audit
 "Two real weeks sorted automate [hours], delegate [hours], founder-only [hours]. I removed or delegated [task] and kept [judgement task] because [money/trust reason]."

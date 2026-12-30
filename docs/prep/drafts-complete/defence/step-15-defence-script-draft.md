@@ -1,3 +1,5 @@
+> **DRAFT SCRIPT FOR CARLO TO RECORD** — first-person speaking draft. Fill every [CARLO: ...] / bracket from your real work, edit into your own words, then record in your own voice.
+
 # Defence script draft — Step 15: The Idea Gate
 
 > **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
@@ -14,8 +16,9 @@ Length: up to 5 minutes. Carlo records in his OWN voice. No voice clone, no AI v
 - Rehearse once aloud with a timer. If over time, cut detail, never speed-read.
 
 ## Script draft (approve / edit every line)
+
 ### 0:00-0:40 Opening
-"Assalamualaikum, I am Carlo. This is Defence 2, the Idea Gate. My decision is [proceed / pivot / adjust / service-first / park — CARLO chooses after evidence]. I will show evidence for, evidence against, and what would reverse me."
+"Assalamualaikum, I am Mohammed Ibrahim Memon. This is Defence 2, the Idea Gate. My decision is [proceed / pivot / adjust / service-first / park — CARLO chooses after evidence]. I will show evidence for, evidence against, and what would reverse me."
 
 ### 0:40-1:50 Evidence for
 "For the idea: [real interview count and roles, anonymised], [price-test result], [prototype session result]. The strongest quote or behaviour was [anonymised, consented]. Files: [links]."

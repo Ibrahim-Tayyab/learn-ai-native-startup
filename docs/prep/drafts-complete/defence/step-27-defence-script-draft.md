@@ -1,3 +1,5 @@
+> **DRAFT SCRIPT FOR CARLO TO RECORD** — first-person speaking draft. Fill every [CARLO: ...] / bracket from your real work, edit into your own words, then record in your own voice.
+
 # Defence script draft — Step 27: The PMF Verdict
 
 > **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
@@ -14,8 +16,9 @@ Length: up to 5 minutes. Carlo records in his OWN voice. No voice clone, no AI v
 - Rehearse once aloud with a timer. If over time, cut detail, never speed-read.
 
 ## Script draft (approve / edit every line)
+
 ### 0:00-0:40 Opening
-"Assalamualaikum, I am Carlo. Defence 4, the PMF verdict. My decision is [proceed / adjust / go back / park]. Every number is against the target I wrote in Step 25 before the pilot."
+"Assalamualaikum, I am Mohammed Ibrahim Memon. Defence 4, the PMF verdict. My decision is [proceed / adjust / go back / park]. Every number is against the target I wrote in Step 25 before the pilot."
 
 ### 0:40-1:50 Numbers
 "Pilot: [real users/shops, related-party labelled if H&H], cycles [ ], activation [ ] vs target [ ], repeat use [ ] vs [ ], result accepted [ ] vs [ ], willingness to pay or renew [ ] vs [ ], cost per result [ ]."
