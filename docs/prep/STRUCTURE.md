@@ -17,3 +17,7 @@ Drafts, checklists, prototype code, visuals and defence scripts for Carlo's revi
 ## Defence scripts and placeholders
 - Defence script drafts (first-person, DRAFT SCRIPT FOR CARLO TO RECORD): `drafts-complete/defence/step-06/15/24/27/35/42/51-defence-script-draft.md`.
 - Placeholder index with own-voice final slots: `defence-placeholder/INDEX.md`.
+
+## Timed scripts and demo assets (2026-12-31)
+- `defence-scripts/step-NN-2min-walkthrough.md` and `step-NN-1min-defence.md` per defence step (06, 15, 24, 27, 35, 42, 51); DRAFT SCRIPT FOR CARLO TO RECORD headers, [CARLO: ...] prompts retained.
+- `demo-assets/` — storyboard per step, title/end cards, slot-in checklist for Carlo's own-voice mp4.
