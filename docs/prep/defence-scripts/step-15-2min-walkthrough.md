@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 15, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 15, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 15 — the Idea Gate (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 15 defence for B4 Founders Academy, and my topic is the Idea Gate. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. Step 15 is the Idea Gate, the first point where my venture had to survive questions instead of encouragement. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] My brief for the gate was to separate what I knew from what I merely believed. [CARLO: state your real brief in one sentence.] Problem, customer, current workaround, willingness to pay: each one needed a source, and an empty box stayed empty rather than being filled with a plausible story.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] Walk through the gate document with me. [CARLO: walk the main screen or file slowly.] Notice the verdict options are wider than pass or fail: proceed, pivot, adjust, go service-first, or park. The gate grades the quality of the evidence and the honesty of the decision, not whether the idea sounds exciting. [CARLO: show your real check and its real result.] The gate also records what would change my mind. If the evidence I am missing arrives and points the other way, the verdict should move, and writing that down in advance stops me moving the goalposts instead. Competitors and workarounds are listed honestly, including the spreadsheet-and-phone-call option customers already trust.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] Here is where my evidence was thinnest, and I will not dress it up. [CARLO: give your real example.] The honest move was to record the gap and what would close it, then check the verdict still held with that gap admitted. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] What I would do next is go and close the biggest evidence gap before building further. [CARLO: state what you would change next.] A gate you can talk your way through is just a door. Thank you.

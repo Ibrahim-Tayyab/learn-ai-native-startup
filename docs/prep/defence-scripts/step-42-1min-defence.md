@@ -1,11 +1,11 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 42, 1min-defence, ~130-150 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 42, 1min-defence, ~115-165 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 42 — the founder operating system (1min-defence)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 42 defence for B4 Founders Academy: the founder operating system. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. [CARLO: name the deliverable on screen.]
+[0:00] Mohammed Ibrahim Memon, Step 42: the founder operating system. Products fail from drift as often as from bad ideas, so this step is the cadence that stops the drift. [CARLO: name the deliverable on screen.]
 
-[0:20] Here is how I did it. I wrote the brief and the limits first, then I let the worker draft inside that envelope. I checked every number and claim against its source, because fluent is not the same as correct. [CARLO: show your check and result.]
+[0:20] A weekly rhythm, a small set of numbers reviewed honestly, and a decisions log that records why, not just what. When the numbers and the story disagree, the numbers win the argument. [CARLO: show your check and result.] The decisions log is the memory of the company: what was decided, on what evidence, and what would reopen it, written before the outcome is known.
 
-[0:40] One failure I caught was this. [CARLO: your real example and fix.] I fixed the instruction and reran the check, so the fix is proven. The worker never approves its own work; a person signs.
+[0:40] The week the system caught me drifting is the example I am showing. [CARLO: your real example and fix.] The correction came from the cadence, not from motivation.
 
-[0:55] If the data changed tomorrow, I would recheck sources, totals, and exceptions before trusting anything. Thank you.
+[0:55] Run the week, or the week runs you. Thank you.

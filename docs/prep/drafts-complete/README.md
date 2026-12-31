@@ -1,21 +1,20 @@
 # docs/prep/drafts-complete — Founders Academy B4 complete drafts (2026-12-30)
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
-> Written 2026-12-30 before this work was done. Do not submit, tag, or present as evidence. Carlo must do the real work, replace every bracket, delete anything untrue, and rewrite in his own words. Zero interviews, pilot users, scores, payments and defences exist at draft time.
+> **DRAFT (Muse-assisted) — not evidence; Mohammed Ibrahim Memon must approve or edit from real work before any use.**
 
 Fork: Ibrahim-Tayyab/learn-ai-native-startup (parent panaversity/learn-ai-native-startup). Local prep repo: `b4-founders-prep-repo/docs/prep/drafts-complete/`. Tag for this prep pack: `prep-founders-drafts-complete` (prep tag only — never a `step-NN-done` tag).
 Graded progress remains **0%**: 0/55 steps done, zero interviews, zero pilot users, zero payments, zero scores, zero defence recordings. Nothing here is evidence.
 
 ## Contents
 - `reflections/` — 55 reflection drafts, Steps 00-54, each labelled DRAFT FOR CARLO APPROVE/EDIT, with evidence-to-link and upstream checklist unticked.
-- `defence/` — 7 defence script drafts ready to rehearse/record after real work: Steps 06, 15, 24, 27, 35, 42, 51. Own voice only; rewrite in Carlo's words; brackets replaced with real evidence or deleted.
+- `defence/` — 7 defence script drafts ready to rehearse/record after real work: Steps 06, 15, 24, 27, 35, 42, 51. Own voice only; rewrite in Mohammed Ibrahim Memon's words; brackets replaced with real evidence or deleted.
 - `gates/` — 4 gate packets: Steps 15, 27, 42, 51. Evidence tables blank/MISSING until real work exists.
 - `interview-pilot/` — interview script, consent, pilot script, pilot consent/agreement, evidence templates. No fake interviews or pilot.
-- `venture/RECOMMENDATION-DRAFT.md` — A Ledger Desk first, B Domain Switch after Step 51; Carlo approves/edits/rejects.
-- `APPROVAL-CHECKLIST.md` — Carlo's approve/edit queue in order.
+- `venture/RECOMMENDATION-DRAFT.md` — A Ledger Desk first, B Domain Switch after Step 51; Mohammed Ibrahim Memon approves/edits/rejects.
+- `APPROVAL-CHECKLIST.md` — Mohammed Ibrahim Memon's approve/edit queue in order.
 
-## Rules that protect Carlo
-Fabricated interview/user/LOI/pilot/payment = auto-fail. No personal/customer data or secrets in git. Defences own voice, no clone. Reflection and decision log in Carlo's own words. Practice scores only after answering solo. Delete or ignore this folder at submission if grader/admin prefers a clean fork; real work lives in `venture/` + step `NOTES.md`.
+## Rules that protect Mohammed Ibrahim Memon
+Fabricated interview/user/LOI/pilot/payment = auto-fail. No personal/customer data or secrets in git. Defences own voice, no clone. Reflection and decision log in Mohammed Ibrahim Memon's own words. Practice scores only after answering solo. Delete or ignore this folder at submission if grader/admin prefers a clean fork; real work lives in `venture/` + step `NOTES.md`.
 
 ## Reflection index
 - Step 00 Readiness Check: `reflections/step-00-reflection-draft.md`

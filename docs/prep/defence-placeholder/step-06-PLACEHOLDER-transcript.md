@@ -1,6 +1,6 @@
 # Step 6 defence transcript — Measure an AI Worker
 
-> Filename/metadata: PLACEHOLDER, generic TTS voice, not Carlo voice.
+> Filename/metadata: PLACEHOLDER, generic TTS voice, not Mohammed Ibrahim Memon voice.
 > Prep only, not graded evidence. Official SUBMITTING.md expects the learner's
 > own voice showing real work; submitting this carries grading risk.
 

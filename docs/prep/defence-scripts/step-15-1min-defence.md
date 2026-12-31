@@ -1,11 +1,11 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 15, 1min-defence, ~130-150 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 15, 1min-defence, ~115-165 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 15 — the Idea Gate (1min-defence)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 15 defence for B4 Founders Academy: the Idea Gate. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. [CARLO: name the deliverable on screen.]
+[0:00] Mohammed Ibrahim Memon, Step 15, the Idea Gate. This is the step where an idea is allowed to die, and killing it here is cheaper than killing it after a build. [CARLO: name the deliverable on screen.]
 
-[0:20] Here is how I did it. I wrote the brief and the limits first, then I let the worker draft inside that envelope. I checked every number and claim against its source, because fluent is not the same as correct. [CARLO: show your check and result.]
+[0:20] The gate asks for evidence, not enthusiasm: who has the problem, how painful it is, and what they do about it today. Anything I could not evidence stayed labelled as a guess. [CARLO: show your check and result.] Pricing belongs at this gate too, even as a rough range, because a painful problem nobody will pay to remove is a hobby with good documentation.
 
-[0:40] One failure I caught was this. [CARLO: your real example and fix.] I fixed the instruction and reran the check, so the fix is proven. The worker never approves its own work; a person signs.
+[0:40] The weakest part of my own case is the part I am showing. [CARLO: your real example and fix.] Naming it at the gate is what stopped me building on top of it.
 
-[0:55] If the data changed tomorrow, I would recheck sources, totals, and exceptions before trusting anything. Thank you.
+[0:55] Pass, pivot, or park, but decide on evidence. Thank you.

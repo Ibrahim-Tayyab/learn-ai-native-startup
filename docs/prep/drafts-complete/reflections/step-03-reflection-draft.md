@@ -1,11 +1,10 @@
 # Step 03: Code You Can Direct — reflection draft
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
-> Written 2026-12-30 before this work was done. Do not submit, tag, or present as evidence. Carlo must do the real work, replace every bracket, delete anything untrue, and rewrite in his own words. Zero interviews, pilot users, scores, payments and defences exist at draft time.
+> **DRAFT (Muse-assisted) — not evidence; Mohammed Ibrahim Memon must approve or edit from real work before any use.**
 
 Phase: Founder's Toolkit (00-06).
 
-## How Carlo uses this draft
+## How Mohammed Ibrahim Memon uses this draft
 1. Do the step first, in the fork, with real evidence. This draft was written before the work and proves nothing.
 2. Approve / edit / reject each line below. If a sentence is not true for you, delete it and write what actually happened.
 3. Paste only the final three reflection lines (your own words) at the end of the real `NOTES.md` for this step. Keep this draft in `docs/prep/` only.
@@ -18,7 +17,7 @@ Phase: Founder's Toolkit (00-06).
 ## Evidence that must exist before this reflection can be used
 - [reviewed diff, tests run, one rejected/changed AI proposal] — currently: **does not exist yet (prep draft, 2026-12-30).**
 - Practice questions: score [CARLO fills after answering solo, before opening answers] / missed domains [CARLO fills]. No score is claimed here.
-- Decision log: [link the real entry where Carlo decided, options rejected, who decided.]
+- Decision log: [link the real entry where Mohammed Ibrahim Memon decided, options rejected, who decided.]
 
 ## Upstream submission checklist (from local prep scaffold, all unticked)
 - [ ] Your fork is synced with the academy repo
@@ -31,6 +30,6 @@ Phase: Founder's Toolkit (00-06).
 - [ ] **Practice questions:** your score and the domains of any misses are in `NOTES.md`, from answering the questions on your own before opening the answers
 - [ ] **Decision log:** any decision this step asked of you is in `venture/docs/decision-log.md`, with the options you weighed and who decided it, and the main one is yours
 
-## Carlo approval
+## Mohammed Ibrahim Memon approval
 - [ ] Approved as edited / [ ] Rejected and rewritten / [ ] Step not done yet — draft stays unused
-- Carlo initials + date: __________
+- Mohammed Ibrahim Memon initials + date: __________

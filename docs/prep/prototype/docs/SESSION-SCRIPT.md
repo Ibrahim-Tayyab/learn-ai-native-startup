@@ -1,5 +1,5 @@
 # Step-14 session script (for LATER real sessions — none have happened)
-Zero sessions in prep. When Carlo recruits real interviewees (consent first,
+Zero sessions in prep. When Mohammed Ibrahim Memon recruits real interviewees (consent first,
 anonymized notes: role/segment/size band/date, no identifiers in repo):
 1. Task first, no pitch: "Show me how you'd handle this entry."
 2. Silence while they try intake → review → close. Note stuck points.

@@ -3,15 +3,15 @@
 - Graded progress: **0%** (0/55 steps, no evidence, no defences, no tags
   `step-NN-done`). Prep core pack: **100% of this prep scope** (venture
   options, interview/pilot plans, gate checklists 15/27/42/51, synthetic
-  prototype spec, defence outlines, Carlo inputs). Ready-to-start once
-  Carlo answers inputs 1–5; full local scaffold (all 55 step checklists)
-  exists outside this folder in Carlo's local prep repo.
+  prototype spec, defence outlines, Mohammed Ibrahim Memon inputs). Ready-to-start once
+  Mohammed Ibrahim Memon answers inputs 1–5; full local scaffold (all 55 step checklists)
+  exists outside this folder in Mohammed Ibrahim Memon's local prep repo.
 - Fork: Ibrahim-Tayyab/learn-ai-native-startup, parent
   panaversity/learn-ai-native-startup (API-verified fork=true).
 - This folder is the only prep pushed to the fork, tagged
   `prep-founders-core-ready`. No academy files edited, no `venture/` or
   step NOTES touched.
-- Blockers (Carlo/admin, in order): venture A/B/C choice; weekly hours;
+- Blockers (Mohammed Ibrahim Memon/admin, in order): venture A/B/C choice; weekly hours;
   monthly budget cap; founding pair/expert signer; toolkit test-out vs
   steps 1–6; interview access counts; pilot access beyond H&H; own
   Cloudflare/Neon/payment-sandbox accounts + spend limits; submission
@@ -25,4 +25,4 @@
   scripts, 4 gate packets), synthetic prototype (test report 9/9 on
   file), README images, generic-voice defence placeholders
   (PLACEHOLDER filenames). Prep **100% of prep scope**, graded **0%**.
-- See B4-VERIFIED-DEC30.md. Carlo-only blockers above unchanged.
+- See B4-VERIFIED-DEC30.md. Mohammed Ibrahim Memon-only blockers above unchanged.

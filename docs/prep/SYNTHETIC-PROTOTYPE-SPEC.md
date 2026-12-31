@@ -6,7 +6,7 @@ people's reactions count, recorded anonymized per INTERVIEW-PLAN.md.
 All names/numbers below are invented for the prop. Never copy them into
 evidence, NOTES, pricing claims, or a pilot report.
 
-## One job, three screens (whichever venture Carlo picks)
+## One job, three screens (whichever venture Mohammed Ibrahim Memon picks)
 1. **Intake:** one message/photo/form in → structured record out, with every
    field showing its origin (who/what supplied it) and uncertainty flagged.
 2. **Review queue:** human approves / edits / rejects before anything is
@@ -27,7 +27,7 @@ evidence, NOTES, pricing claims, or a pilot report.
 - Tenant label hard-coded "SYNTHETIC DEMO"; approval click is the only
   side effect and it writes only to local demo state.
 - Low-graphics, phone-readable, works offline; Roman Urdu + English labels
-  toggle if Carlo wants it for shop-floor sessions.
+  toggle if Mohammed Ibrahim Memon wants it for shop-floor sessions.
 - Session script: task first ("show me how you'd handle this"), silence
   while they try, then price/worth question; never pitch before the task.
 

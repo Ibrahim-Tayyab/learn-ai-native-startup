@@ -1,6 +1,6 @@
 # Step 42 defence transcript — The Founder Operating System
 
-> Filename/metadata: PLACEHOLDER, generic TTS voice, not Carlo voice.
+> Filename/metadata: PLACEHOLDER, generic TTS voice, not Mohammed Ibrahim Memon voice.
 > Prep only, not graded evidence. Official SUBMITTING.md expects the learner's
 > own voice showing real work; submitting this carries grading risk.
 

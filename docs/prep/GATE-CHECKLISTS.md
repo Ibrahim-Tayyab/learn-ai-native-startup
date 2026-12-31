@@ -4,7 +4,7 @@ Source: upstream step README submission checklists + SUBMITTING.md §§6,9,10.
 Rule for every gate: never tag until evidence is in; pass = evidence quality
 + honest decision (proceed / pivot / adjust / service-first / park can pass);
 defence own-voice link at top of NOTES.md; no secrets/personal/customer data;
-decision log entry is Carlo's own decision; reflection in Carlo's own words.
+decision log entry is Mohammed Ibrahim Memon's own decision; reflection in Mohammed Ibrahim Memon's own words.
 Nothing below is done. Graded progress: 0%.
 
 ## Step 15 — Idea gate (Defence 2)
@@ -13,7 +13,7 @@ Nothing below is done. Graded progress: 0%.
       decision + what would reverse it (or open question/owner/date)
 - [ ] `vertical-decision.md` final; decision log has gate decision
 - [ ] Second AI reviewed gate doc; NOTES.md says what changed
-- [ ] If pivot/park: NOTES.md says how Carlo continues (new hypothesis or Ledger Desk)
+- [ ] If pivot/park: NOTES.md says how Mohammed Ibrahim Memon continues (new hypothesis or Ledger Desk)
 - [ ] Defence 2 recorded (own voice ≤5 min) + linked at top of NOTES.md
 - [ ] NOTES.md: "Done when" first line, Gilsdorf grades + evidence, do-differently
 - [ ] Practice questions score + missed domains (answered solo before answers)
@@ -24,7 +24,7 @@ Nothing below is done. Graded progress: 0%.
 - [ ] Fork synced; work in `venture/`; notes in step-27 NOTES.md
 - [ ] `pmf-verdict.md`: all seven sections, each number vs step-25 target
 - [ ] Sean Ellis result reported with sample size (real pilot users only)
-- [ ] Case against + Carlo's answer; second AI reviewed
+- [ ] Case against + Mohammed Ibrahim Memon's answer; second AI reviewed
 - [ ] Decision follows evidence + reversal condition; adjust/pivot/go-back
       path stated in NOTES.md if chosen
 - [ ] Defence 4 recorded + linked; NOTES/practice/reflection as step 15
@@ -35,7 +35,7 @@ Nothing below is done. Graded progress: 0%.
 - [ ] `founder-audit.md`: two real weeks sorted automate/delegate/founder-only
 - [ ] `cadence.md`, `spec-template.md`, `bug-triage.md`; one real feature
       this week went through the template
-- [ ] Weekly metrics brief runs on schedule without Carlo
+- [ ] Weekly metrics brief runs on schedule without Mohammed Ibrahim Memon
 - [ ] `launch-gate.md`: all three parts with evidence; second AI reviewed
 - [ ] Tenant isolation: brief reads each company under its own walls/audited
       service identity, shows no customer names

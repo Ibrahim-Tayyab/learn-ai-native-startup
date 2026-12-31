@@ -1,11 +1,11 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 06, 1min-defence, ~130-150 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 06, 1min-defence, ~115-165 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 06 — measuring an AI worker (1min-defence)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 06 defence for B4 Founders Academy: measuring an AI worker. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. [CARLO: name the deliverable on screen.]
+[0:00] Assalamualaikum. Mohammed Ibrahim Memon, Step 06. Before building more, I had to answer an uncomfortable question: how would I know if this worker is actually any good? [CARLO: name the deliverable on screen.]
 
-[0:20] Here is how I did it. I wrote the brief and the limits first, then I let the worker draft inside that envelope. I checked every number and claim against its source, because fluent is not the same as correct. [CARLO: show your check and result.]
+[0:20] So this step is measurement. A golden set of cases with known answers, checks in code where code can check, and cost counted per finished outcome, not per token spent looking busy. [CARLO: show your check and result.] Failure modes get names, not just counts, because ten failures of one kind is a fixable bug while ten different failures is a design problem, and the average cannot tell those apart.
 
-[0:40] One failure I caught was this. [CARLO: your real example and fix.] I fixed the instruction and reran the check, so the fix is proven. The worker never approves its own work; a person signs.
+[0:40] The measure that surprised me is the one I am showing. [CARLO: your real example and fix.] It changed what I fixed next, which is exactly what a measure is for.
 
-[0:55] If the data changed tomorrow, I would recheck sources, totals, and exceptions before trusting anything. Thank you.
+[0:55] No score I cannot reproduce, no claim I cannot show. Thank you.

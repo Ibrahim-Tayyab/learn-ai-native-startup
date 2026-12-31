@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 35, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 35, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 35 — production readiness (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 35 defence for B4 Founders Academy, and my topic is production readiness. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] I am Mohammed Ibrahim Memon. Step 35 asks whether this product is ready for production, which is a different question from whether it works. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] My brief listed what production actually demands. [CARLO: state your real brief in one sentence.] Logs and traces that explain a failure after the fact, a budget that stops a runaway run, a rollback that has been practised rather than merely described, and a support route that ends at a person.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] Walk the readiness evidence with me. [CARLO: walk the main screen or file slowly.] Here is a failure being detected and recorded, here is the cost of a run against its cap, and here is the previous version restored. Each claim is shown, not asserted. [CARLO: show your real check and its real result.] Data handling was checked end to end: what is stored, where, for how long, and how a customer gets it back or gets it deleted. The on-call path names a person and a first check, not a vague promise to monitor. And the release process gates on the evaluation set, so a version that regresses does not ship on optimism.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] One part of the system was not ready, and pretending otherwise would have been the real failure. [CARLO: give your real example.] I fixed the gap, then repeated the same check under the same conditions to prove it closed. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] Next I would rehearse the bad day on a schedule, not once. [CARLO: state what you would change next.] Readiness is a practice, not a certificate. Thank you.

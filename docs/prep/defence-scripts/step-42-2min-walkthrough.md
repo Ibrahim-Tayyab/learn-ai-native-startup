@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 42, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 42, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 42 — the founder operating system (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 42 defence for B4 Founders Academy, and my topic is the founder operating system. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. Step 42 builds the founder operating system: the routine that keeps a one-person company honest. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] My brief was deliberately small. [CARLO: state your real brief in one sentence.] A weekly review with the same few numbers, a decisions log written at decision time, and a rule that customer evidence outranks my own enthusiasm when the two conflict.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] Here is a week inside that system. [CARLO: walk the main screen or file slowly.] The numbers come first, then what they force me to admit, then the one or two actions that follow. Decisions are recorded with their reasons, so future me can audit past me instead of rewriting history. [CARLO: show your real check and its real result.] Customer contact has a fixed place in the week, because a founder who only builds will optimise for an imaginary customer with great confidence. Money gets the same weekly honesty as metrics: runway, spend against plan, and the one expense that is not earning its place. The system is reviewed itself each month, and anything nobody used gets deleted.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] The system caught a real problem in my own working pattern. [CARLO: give your real example.] I changed the routine at the point where the drift started, and the following weeks show whether the change held. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] Next I would cut the metric list further, not grow it. [CARLO: state what you would change next.] An operating system nobody runs is just a document. Thank you.

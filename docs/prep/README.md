@@ -8,7 +8,7 @@
 
 ![Repository structure](assets/b4-structure.png)
 
-> **Clearly labelled prep, pushed 2026-12-30 at Carlo's order (parallel prep;
+> **Clearly labelled prep, pushed 2026-12-30 at Mohammed Ibrahim Memon's order (parallel prep;
 > B4 graded work comes after B1 in his order).** Nothing in this folder is a
 > completed step, interview, user, pilot, payment, letter of intent,
 > reflection, score, or defence. Zero interviews and zero pilot users exist.
@@ -17,6 +17,21 @@
 > `step-NN-done` only when truly finished with real evidence. This folder must
 > never be presented as that evidence; delete or ignore it at submission if
 > the grader/admin prefers a clean fork.
+
+## Status (updated 1 January 2027)
+
+- **Prep only; graded readiness 0%.** Nothing in this folder is a completed
+  step, interview, pilot, payment, reflection, score or defence. Zero
+  interviews and zero pilot users exist, and none is claimed anywhere here.
+- Prepared with Muse's help in December 2026 as planning material.
+  DRAFT, PLACEHOLDER and CARLO-prompt labels are retained on purpose until
+  Mohammed Ibrahim Memon replaces them from real evidence.
+- Still Mohammed Ibrahim Memon's alone: the venture choice, real customer
+  interviews and pilot, gate evidence, reflections in his own words, and
+  own-voice defence recordings.
+- 1 January 2027 cleanup: 5 broken relative links fixed, repeated banners
+  shortened to one line, defence-script drafts reworded per step. No label
+  was stripped and no interview, pilot or score was added.
 
 ## Sanity check against official upstream (read 2026-12-30)
 - Upstream: panaversity/learn-ai-native-startup; this fork:
@@ -46,16 +61,16 @@
 
 ## Contents
 - VENTURE-OPTIONS.md — A Ledger Desk / B order-to-delivery / C sales
-  follow-up; Carlo chooses, no decision made.
+  follow-up; Mohammed Ibrahim Memon chooses, no decision made.
 - INTERVIEW-PLAN.md — Karachi roles, consent script, past-behaviour
   questions, anonymized evidence format. Plan only.
 - PILOT-PLAN.md — recruit/run/safety plan for steps 26–27. Plan only.
 - GATE-CHECKLISTS.md — steps 15/27/42/51 checklists (from upstream step
   submission checklists), all boxes unticked.
 - SYNTHETIC-PROTOTYPE-SPEC.md — step-14 prop spec on invented data only.
-- DEFENCE-OUTLINES.md — outline prompts only; Carlo records own voice,
+- DEFENCE-OUTLINES.md — outline prompts only; Mohammed Ibrahim Memon records own voice,
   no clone, no verbatim script.
-- CARLO-INPUTS.md — decisions only Carlo can make, in order.
+- CARLO-INPUTS.md — decisions only Mohammed Ibrahim Memon can make, in order.
 - STATUS.md — honest % and blockers.
 - drafts-complete/ — 55 reflection drafts (00–54), 7 defence script
   drafts, 4 gate packets, interview/pilot pack, venture recommendation.
@@ -66,6 +81,6 @@
 - assets/ — README images. B4-VERIFIED-DEC30.md — Dec 30 verification.
 
 ## Order of work
-B1 AI at Work first (Carlo's order), B4 prep in parallel, B4 graded steps
-after. First real B4 actions: Carlo answers CARLO-INPUTS 1–5, then Step 00
+B1 AI at Work first (Mohammed Ibrahim Memon's order), B4 prep in parallel, B4 graded steps
+after. First real B4 actions: Mohammed Ibrahim Memon answers CARLO-INPUTS 1–5, then Step 00
 in this fork honestly (hours, budget, venture, partner/expert, toolkit).

@@ -1,15 +1,14 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — first-person speaking draft. Fill every [CARLO: ...] / bracket from your real work, edit into your own words, then record in your own voice.
+> **DRAFT SCRIPT (Muse-assisted)** — first-person speaking draft; fill every [CARLO: ...] from real work, edit into your own words, record in your own voice.
 
 # Defence script draft — Step 24: Security Review Before Any User
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
-> Written 2026-12-30 before this work was done. Do not submit, tag, or present as evidence. Carlo must do the real work, replace every bracket, delete anything untrue, and rewrite in his own words. Zero interviews, pilot users, scores, payments and defences exist at draft time.
+> **DRAFT — prepared with Muse; prep only, not graded work or evidence (status in `docs/prep/README.md`).**
 
 Type: build milestone. Goal: Show it running, one job, one isolation/approval decision and the test that proves it.
-Length: up to 5 minutes. Carlo records in his OWN voice. No voice clone, no AI voice.
+Length: up to 5 minutes. Mohammed Ibrahim Memon records in his OWN voice. No voice clone, no AI voice.
 
 ## Ready-to-record rules (read before recording)
-- This is a rehearsal draft, not a text to read word-for-word. Upstream expects Carlo talking through his own work. Rewrite each segment in your own words, then record from cue headings only.
+- This is a rehearsal draft, not a text to read word-for-word. Upstream expects Mohammed Ibrahim Memon talking through his own work. Rewrite each segment in your own words, then record from cue headings only.
 - Replace every bracket with a real number/file/date from your NOTES.md, or delete the line. Never invent a user, score, cost or result to fill a bracket.
 - Show only synthetic or consenting-customer data. Hide secrets, tokens, personal details and other tenants.
 - Demo runs today before recording; dated backup screenshots ready; link opens without sign-in; link placed at top of the real step NOTES.md.
@@ -45,4 +44,4 @@ Length: up to 5 minutes. Carlo records in his OWN voice. No voice clone, no AI v
 - [ ] Own voice, face/screen as upstream requires, quiet room, timer visible
 - [ ] Demo + backup screenshots tested today; no secret/personal data on screen
 - [ ] Recording link opens without sign-in; placed at top of step NOTES.md
-- [ ] Carlo approval: approved as edited / rejected and rewritten — initials + date: __________
+- [ ] Mohammed Ibrahim Memon approval: approved as edited / rejected and rewritten — initials + date: __________

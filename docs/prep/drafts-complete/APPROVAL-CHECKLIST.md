@@ -1,7 +1,6 @@
-# Carlo approval checklist — drafts-complete
+# Mohammed Ibrahim Memon approval checklist — drafts-complete
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
-> Written 2026-12-30 before this work was done. Do not submit, tag, or present as evidence. Carlo must do the real work, replace every bracket, delete anything untrue, and rewrite in his own words. Zero interviews, pilot users, scores, payments and defences exist at draft time.
+> **DRAFT — Muse prep, not a completed step; no run, score, interview or result is claimed here.**
 
 Work in this order. Approving a draft never makes the step done; it only means the wording is ready to use after real work.
 
@@ -20,7 +19,7 @@ Work in this order. Approving a draft never makes the step done; it only means t
 
 ## Per step, when the real step is done
 - [ ] Replace brackets with real evidence links; delete untrue draft lines
-- [ ] Reflection final three lines in Carlo's own words in real NOTES.md
-- [ ] Practice score/misses recorded by Carlo; decision log entry by Carlo
+- [ ] Reflection final three lines in Mohammed Ibrahim Memon's own words in real NOTES.md
+- [ ] Practice score/misses recorded by Mohammed Ibrahim Memon; decision log entry by Mohammed Ibrahim Memon
 - [ ] Defence recorded own-voice where required (6/15/24/27/35/42/51)
 - [ ] Only then tag `step-NN-done` in the fork

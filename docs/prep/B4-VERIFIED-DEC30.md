@@ -31,10 +31,10 @@ Upstream: https://github.com/panaversity/learn-ai-native-startup
 - Venture: `VENTURE-OPTIONS.md` A Ledger Desk default / B furniture
   order-to-delivery / C sales follow-up, plus
   `drafts-complete/venture/RECOMMENDATION-DRAFT.md` (A first, B switch
-  after step 51). **Carlo chooses; no decision made.**
+  after step 51). **Mohammed Ibrahim Memon chooses; no decision made.**
 
 ## Defence placeholders (`docs/prep/defence-placeholder/`)
-Generic TTS voice (not Carlo, not a clone) MP3 + MP4 + transcript for
+Generic TTS voice (not Mohammed Ibrahim Memon, not a clone) MP3 + MP4 + transcript for
 steps 6, 15, 24, 27, 35, 42, 51 (39–49 seconds each). Spoken/on-screen
 content is clean defence narration only, no placeholder/swap wording
 inside it, and no interview/pilot/user/payment/score is claimed.
@@ -53,12 +53,12 @@ verification pass; the recorded report is the evidence on file.
 `b4-overview.png`, `b4-gates-defences.png`, `b4-prototype.png`,
 `b4-structure.png`, referenced at the top of `docs/prep/README.md`.
 
-## Carlo-only (blocks graded work, in order)
+## Mohammed Ibrahim Memon-only (blocks graded work, in order)
 1. Venture A/B/C choice with reason (Step 00/07).
 2. Weekly hours + monthly budget cap + founding pair / expert signer.
 3. Toolkit test-out to Step 7, or do Steps 1–6.
 4. Interview access counts by role; pilot access beyond H&H.
 5. Own Cloudflare/Neon/payment-sandbox accounts + spend limits.
 6. Real interviews, pilot, reflections, decision log, practice scores,
-   and own-voice defences — only Carlo can do these.
+   and own-voice defences — only Mohammed Ibrahim Memon can do these.
 7. Admin: submission form link + deadline (still TODO upstream).

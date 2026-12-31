@@ -1,7 +1,6 @@
 # Evidence templates draft — interview, pilot, incident
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
-> Written 2026-12-30 before this work was done. Do not submit, tag, or present as evidence. Carlo must do the real work, replace every bracket, delete anything untrue, and rewrite in his own words. Zero interviews, pilot users, scores, payments and defences exist at draft time.
+> **DRAFT — Muse prep, not a completed step; no run, score, interview or result is claimed here.**
 
 Blank templates. An empty template is not evidence. Fill only from real, consented activity; keep raw material offline.
 

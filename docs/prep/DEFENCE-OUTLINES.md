@@ -9,7 +9,7 @@ Defence steps: 6, 15, 24, 27, 35, 42, 51. Pass/fail; failed defence re-recorded 
 ## Build milestones (6, 24, 35)
 1. It works - show it running (<1 min). 2. One job through the code/trace to result.
 3. One isolation/approval decision + test that proves it (step 6: one traced call + cost).
-4. One decision Carlo made himself (options, rejected, why, what changes it) + one AI proposal he changed/refused/fixed.
+4. One decision Mohammed Ibrahim Memon made himself (options, rejected, why, what changes it) + one AI proposal he changed/refused/fixed.
 
 ## Stage gates (15, 27, 42, 51)
 1. Evidence for AND against, where it lives. 2. His decision.

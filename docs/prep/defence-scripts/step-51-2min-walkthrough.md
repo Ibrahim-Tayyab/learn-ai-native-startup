@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 51, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 51, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 51 — the capstone and Demo Day (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 51 defence for B4 Founders Academy, and my topic is the capstone and Demo Day. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] I am Mohammed Ibrahim Memon, and this is Step 51: the capstone and Demo Day. Two minutes, the whole arc, and no number I cannot stand behind. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] The brief I set at the start named the customer and the outcome. [CARLO: state your real brief in one sentence.] Since then the gates did their work: the idea was tested before it was built, security was reviewed before any user arrived, and the PMF verdict followed the evidence wherever it pointed.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] Here is the product doing its job, end to end. [CARLO: walk the main screen or file slowly.] Watch the approval point and the record it leaves, because trust is the feature. Then the traction, stated plainly: what exists, what does not yet, and what the next evidence milestone is. [CARLO: show your real check and its real result.] What the demo cannot show, the record can: the evaluation set behind the quality claim, the security review before the first user, and the verdict documents where the evidence was weighed in the open. The ask from here is specific, the next milestone is evidence-shaped, and the risks are named rather than hidden behind the roadmap.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] The failure I am showing shaped the product more than any success did. [CARLO: give your real example.] I fixed the rule behind it and reran the check, and that discipline, not the demo polish, is what I am really presenting. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] What comes next is the next evidence gap, closed in the open. [CARLO: state what you would change next.] That is the company I am building. Thank you.

@@ -1,7 +1,7 @@
 # Pitch DRAFT — B4 Founders Academy (Ledger Desk path)
 
 > **DRAFT FOR CARLO REVIEW — not final, not evidence.** Written 2026-12-31
-> for the recommended Option A in `VENTURE-RECOMMENDATION-MEMO.md`. If Carlo
+> for the recommended Option A in `VENTURE-RECOMMENDATION-MEMO.md`. If Mohammed Ibrahim Memon
 > chooses B or C, this pitch must be rewritten. No customer, interview,
 > pilot or revenue is claimed anywhere below.
 

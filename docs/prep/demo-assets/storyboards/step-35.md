@@ -1,10 +1,10 @@
-> **DRAFT STORYBOARD FOR CARLO TO RECORD** — Step 35. Placeholder media stays labeled PLACEHOLDER; this is a shot plan, not a recorded walkthrough.
+> **DRAFT STORYBOARD (Muse-assisted)** — Step 35; shot plan only, placeholder media stays PLACEHOLDER, not a recorded walkthrough.
 
 # Step 35 storyboard — production readiness
 
 | Time | Visual | Spoken line |
 |---|---|---|
-| 0:00 | Title card `../title-card.png`, then Carlo on camera | Opening: name, Step 35, topic |
+| 0:00 | Title card `../title-card.png`, then Mohammed Ibrahim Memon on camera | Opening: name, Step 35, topic |
 | 0:20 | Deliverable full-screen, zoom readable, no secrets/personal data | The job and the brief I wrote first |
 | 0:50 | Deliverable beside source/check evidence | How I checked it myself [CARLO: real check] |
 | 1:20 | Failure example and rerun evidence | What went wrong, my fix, rerun proof |

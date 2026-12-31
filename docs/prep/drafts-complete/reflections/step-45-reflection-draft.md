@@ -1,11 +1,10 @@
 # Step 45: Your Moat — reflection draft
 
-> **DRAFT FOR CARLO APPROVE/EDIT — PREP ONLY, NOT GRADED EVIDENCE.**
-> Written 2026-12-30 before this work was done. Do not submit, tag, or present as evidence. Carlo must do the real work, replace every bracket, delete anything untrue, and rewrite in his own words. Zero interviews, pilot users, scores, payments and defences exist at draft time.
+> **DRAFT — prepared with Muse; prep only, not graded work or evidence (status in `docs/prep/README.md`).**
 
 Phase: Scale (43-51).
 
-## How Carlo uses this draft
+## How Mohammed Ibrahim Memon uses this draft
 1. Do the step first, in the fork, with real evidence. This draft was written before the work and proves nothing.
 2. Approve / edit / reject each line below. If a sentence is not true for you, delete it and write what actually happened.
 3. Paste only the final three reflection lines (your own words) at the end of the real `NOTES.md` for this step. Keep this draft in `docs/prep/` only.
@@ -18,7 +17,7 @@ Phase: Scale (43-51).
 ## Evidence that must exist before this reflection can be used
 - [moat analysis linked to customer evidence] — currently: **does not exist yet (prep draft, 2026-12-30).**
 - Practice questions: score [CARLO fills after answering solo, before opening answers] / missed domains [CARLO fills]. No score is claimed here.
-- Decision log: [link the real entry where Carlo decided, options rejected, who decided.]
+- Decision log: [link the real entry where Mohammed Ibrahim Memon decided, options rejected, who decided.]
 
 ## Upstream submission checklist (from local prep scaffold, all unticked)
 - [ ] Your fork is synced with the academy repo
@@ -31,6 +30,6 @@ Phase: Scale (43-51).
 - [ ] `moat.md` opens with the five-moat scorecard: each moat scored 0 to 3 with its evidence, the feature test answered, and the weakest moat with one action and a date to score it again
 - [ ] `growth-and-platform-risk.md` names each growth loop with its measure and today's value (or says there is none yet), and answers the platform cut-off test from your data, with the rehearsal's result, for your biggest pla
 
-## Carlo approval
+## Mohammed Ibrahim Memon approval
 - [ ] Approved as edited / [ ] Rejected and rewritten / [ ] Step not done yet — draft stays unused
-- Carlo initials + date: __________
+- Mohammed Ibrahim Memon initials + date: __________

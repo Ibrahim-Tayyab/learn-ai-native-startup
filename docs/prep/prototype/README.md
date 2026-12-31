@@ -40,5 +40,5 @@ Requires Node 20+ for tests; the page itself is static HTML/CSS/JS.
 ## Deployment status
 **Not deployed.** Local test only + runbook — see
 [docs/DEPLOYMENT-RUNBOOK.md](docs/DEPLOYMENT-RUNBOOK.md) for why and the exact
-free-tier steps Carlo runs after venture/budget/spend-limit decisions.
+free-tier steps Mohammed Ibrahim Memon runs after venture/budget/spend-limit decisions.
 No deployment URL exists; do not invent one.

@@ -1,13 +1,13 @@
-> **DRAFT SCRIPT FOR CARLO TO RECORD** — Step 06, 2min-walkthrough, ~260-300 words. First-person speaking draft; fill every [CARLO: ...] from your real work, edit into your own words, then record in your own voice. No score, interview, or result is claimed here.
+> **DRAFT SCRIPT (Muse-assisted)** — Step 06, 2min-walkthrough, ~210-265 words; fill every [CARLO: ...] from real work and record in your own voice. No score, interview or result is claimed.
 
 # Step 06 — measuring an AI worker (2min-walkthrough)
 
-[0:00] Assalamualaikum, I am Mohammed Ibrahim Memon. This is my Step 06 defence for B4 Founders Academy, and my topic is measuring an AI worker. [CARLO: name the exact deliverable files you are showing on screen.]
+[0:00] I am Mohammed Ibrahim Memon. Step 06 is about measuring an AI worker, and I will be careful here: a number without a method is marketing, not measurement. [CARLO: name the exact deliverable files you are showing on screen.]
 
-[0:20] First, the job itself. I am working on measuring an AI worker honestly before any real user, interview, or pilot claim. I wrote the brief first, so the outcome, inputs, and limits were my decision, not improvised by the model. [CARLO: state your real brief in one sentence.] The worker drafts; a person approves before anything leaves the system.
+[0:20] My brief defined the outcome first, then the measures that would prove it. [CARLO: state your real brief in one sentence.] Accuracy against cases with known answers, failure modes named rather than averaged away, and cost per completed outcome so the business side is in the same picture as the quality side.
 
-[0:50] Now I will show you the work. Here is the deliverable, and here is the source it came from, side by side. [CARLO: walk the main screen or file slowly.] Every number traces back to a source, a rule, or a test. I rechecked the totals myself, because confident is not the same as correct. [CARLO: show your real check and its real result.]
+[0:50] Here is the evaluation running. [CARLO: walk the main screen or file slowly.] Each case is scored against its source, and the failures are listed individually, because an average can hide the one failure a customer would actually feel. Where a judge model is used, it is itself checked against human labels. [CARLO: show your real check and its real result.] The sealed holdout matters as much as the visible set. Cases the worker was tuned on cannot prove it generalises, so part of the set stays untouched until the claim is made. And every measure has an owner and a rerun command, because a metric nobody can reproduce next month is just a screenshot with confidence.
 
-[1:20] One thing that went wrong, or could easily have gone wrong, was this. [CARLO: give your real example.] I caught it against the source and my written rule, fixed the instruction, not just the answer, and reran the check. [CARLO: show the rerun evidence.]
+[1:20] One result did not match what I expected, and it was the most useful thing in the step. [CARLO: give your real example.] I checked whether the worker, the case, or my measure was wrong before changing anything, then reran the same set. [CARLO: show the rerun evidence.]
 
-[1:45] My decision: keep the worker in a clear envelope with approval gates, measured on checked results, not fluency. If the data changed tomorrow, I would recheck the sources, the totals, and the exceptions before trusting a single line. [CARLO: state what you would change next.] That is the standard I will keep for every step that follows from here. Thank you.
+[1:45] Next I would grow the golden set from real failures rather than invented ones. [CARLO: state what you would change next.] Measurement is a habit, not a milestone. Thank you.
