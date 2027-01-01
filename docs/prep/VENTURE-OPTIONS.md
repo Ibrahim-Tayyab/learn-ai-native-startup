@@ -1,6 +1,6 @@
 > PREP ONLY (docs/prep/, 2026-12-30) — not graded evidence. See README.md in this folder.
 
-# Venture options - CARLO CHOOSES (no decision made)
+# Venture options — CHOSEN 2027-01-01: Option A Ledger Desk (see LEDGER-DESK-CHOSEN-JAN1.md)
 
 Context: Mohammed Ibrahim Memon runs H&H Emporium, furniture, Nursery Furniture Market, Karachi.
 Academy default is Ledger Desk (bookkeeping/monthly close for small businesses/retailers),
